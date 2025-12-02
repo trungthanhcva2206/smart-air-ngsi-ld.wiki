@@ -238,18 +238,6 @@ Welcome to the Smart Air NGSI-LD documentation wiki! This wiki provides comprehe
 - [[Admin API](https://claude.ai/chat/API-Admin)](API-Admin)
 - [[Webhooks](https://claude.ai/chat/API-Webhooks)](API-Webhooks)
 
-### Contributing
-- [[Contributing Guide](https://claude.ai/chat/Contributing)](Contributing)
-- [[Code Style Guide](https://claude.ai/chat/Code-Style-Guide)](Code-Style-Guide)
-- [[Testing Guidelines](https://claude.ai/chat/Testing-Guidelines)](Testing-Guidelines)
-- [[Release Process](https://claude.ai/chat/Release-Process)](Release-Process)
-
-### Reference
-- [[Environment Variables Reference](https://claude.ai/chat/Reference-Environment-Variables)](Reference-Environment-Variables)
-- [[Configuration Options](https://claude.ai/chat/Reference-Configuration)](Reference-Configuration)
-- [[Error Codes](https://claude.ai/chat/Reference-Error-Codes)](Reference-Error-Codes)
-- [[Glossary](https://claude.ai/chat/Glossary)](Glossary)
-- [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
 
 ---
 
@@ -322,15 +310,12 @@ Smart Air NGSI-LD is an IoT platform for real-time air quality monitoring built 
 ## 🤝 Community & Support
 
 ### Get Help
-- 📖 Read the [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
 - 🐛 Report bugs in [[Issues](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/issues)](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/issues)
 - 💬 Ask questions in [[Discussions](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/discussions)](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/discussions)
-- 📧 Email maintainers (see [[Contact](https://claude.ai/chat/035f9401-65f4-4ef0-8409-ea569b4861be#contact)](#contact))
 
 ### Contribute
-- See [[Contributing Guide](https://claude.ai/chat/Contributing)](Contributing)
+- See [[Contributing Guide](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/CONTRIBUTING.md)](Contributing)
 - Check [[Good First Issues](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/labels/good%20first%20issue)](https://github.com/trungthanhcva2206/smart-air-ngsi-ld/labels/good%20first%20issue)
-- Review [[Code of Conduct](https://claude.ai/chat/Code-of-Conduct)](Code-of-Conduct)
 
 ---
 
